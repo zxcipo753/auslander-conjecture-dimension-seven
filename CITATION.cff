@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Auslander's conjecture in dimension seven"
+authors:
+  - family-names: Wu
+    given-names: Peiwei
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+  - family-names: Peng
+    given-names: Qian
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+date-released: 2026-12-27
+version: "1.0.0"
+repository-code: "https://github.com/zxcipo753/auslander-conjecture-dimension-seven"
+license: MIT
